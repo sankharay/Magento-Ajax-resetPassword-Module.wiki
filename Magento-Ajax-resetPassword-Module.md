@@ -9,3 +9,6 @@ But client want oonce user click on enter system send email reset password link 
 NOTE : this feature was not in old versions this feature introduced in magento 1.1.16
 
 i didn’t built auto installation but i add module in folder with instrucation and upload on my website. whole module built by me if you guys face any problem in installation please mail me at : sandeep@sandeepsingh.us
+
+login to :  http://www.sandeepsingh.us/product/magento-ajax-resetpassword-module/
+
